@@ -58,17 +58,12 @@ Fiscal year 2026 so far (October 2025 to July 2026, preliminary):
 
 | File | What it is |
 |---|---|
-| `WIC_Dashboard.pbip` | The dashboard, saved as a Power BI project (open with Power BI Desktop, free) |
-| `WIC_Dashboard.SemanticModel/` | The data model as text: tables, Power Query steps, relationships and DAX measures (`definition/tables/_Measures.tmdl`) |
-| `WIC_Dashboard.Report/` | The report pages and visuals, one JSON file per visual |
 | `screenshots/` | The three pages as PDF files (FY 2025, and FY 2026 so far) and as images (FY 2025, plus the FY 2026 overview) |
 | `data/` | The three tidy CSV files the dashboard reads |
-| `raw/` | The four USDA Excel files, as downloaded |
 | `measures.dax` | Calendar table and all DAX measures |
-| `prepare_data.R` | Turns the USDA files in `raw/` into the CSV files in `data/` |
-| `wic_theme.json` | Power BI color theme |
+| `prepare_data.R` | Turns the four USDA Excel files into the CSV files in `data/` |
 
-**To open it:** download the folder, open `WIC_Dashboard.pbip` in Power BI Desktop and click **Home → Refresh**. The queries read the three CSV files in `data/` from the folder where the project was built; if you saved it somewhere else, point them to your copy in **Transform data → Data source settings → Change source**.
+The Power BI project file (`.pbip`) with the full report is kept in a private repository and is available on request.
 
 ## Limitations
 
@@ -80,3 +75,5 @@ Fiscal year 2026 so far (October 2025 to July 2026, preliminary):
 ## Author
 
 Maria Alvarez-Nuncio, MPH · [LinkedIn](https://www.linkedin.com/in/maria-alvarez-nuncio) · [Portfolio](https://mariaalvarez95.github.io/)
+
+© 2026 Maria Alvarez-Nuncio. Shared for portfolio review; all rights reserved.
